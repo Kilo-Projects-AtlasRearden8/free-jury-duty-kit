@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jury Duty Date Tracker — Asdale Dynamics, LLC</title>
+<style>
+  @media print {
+    body { font-size: 11pt; color: #000; background: #fff; }
+    .no-print, .credit, .noprint { display: none !important; }
+    a { text-decoration: none; color: #000; }
+    input[type="checkbox"] { width: 14px; height: 14px; }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: #1a1a1a; margin: 0; padding: 18px; background: #f7f7f7; }
+  .container { max-width: 800px; margin: 0 auto; background: #fff; padding: 26px 30px 30px; border: 1px solid #ccc; }
+  header { border-bottom: 3px double #1a1a1a; padding-bottom: 12px; margin-bottom: 18px; }
+  h1 { font-size: 20pt; margin: 0 0 4px 0; letter-spacing: 0.2px; }
+  h2 { font-size: 12.5pt; margin: 20px 0 6px; border-bottom: 1px solid #999; padding-bottom: 3px; }
+  h3 { font-size: 11pt; margin: 14px 0 5px; }
+  .subtitle { font-size: 9.5pt; color: #444; margin-top: 2px; }
+  .tip { background: #eef6ff; border-left: 4px solid #2f6f9f; padding: 8px 12px; font-size: 8.8pt; margin: 10px 0 14px; }
+  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 16px; margin: 10px 0 4px; }
+  .field { font-size: 9pt; }
+  .field input { width: 100%; border: none; border-bottom: 1px solid #666; padding: 2px 0; background: transparent; font-size: 9pt; }
+  .field input:focus { outline: none; border-bottom-color: #1a1a1a; }
+  label { font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.5px; color: #666; }
+  ul { list-style: none; padding: 0; margin: 8px 0 14px; }
+  ul li { margin: 0 0 6px; font-size: 9.6pt; }
+  ul li input { margin-right: 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 9pt; }
+  th, td { border: 1px solid #777; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #eaeaea; font-weight: bold; }
+  tr.empty td { height: 24px; }
+  td input, td select { width: 100%; border: none; border-bottom: 1px solid #666; padding: 2px 0; background: transparent; font-size: 9pt; }
+  td input:focus { outline: none; border-bottom-color: #1a1a1a; }
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 16px; margin: 10px 0; }
+  .summary .field { font-size: 9pt; }
+  .notice { background: #f3f3f3; border-left: 4px solid #1a1a1a; padding: 8px 12px; font-size: 8.8pt; margin: 12px 0; }
+  .credit { font-size: 8pt; color: #555; border-top: 1px solid #ccc; margin-top: 22px; padding-top: 8px; }
+  .nobreak { page-break-inside: avoid; }
+  .yesno span { margin-right: 10px; font-size: 8.8pt; }
+  .reminders li { font-size: 9.4pt; margin: 0 0 4px; }
+</style>
+</head>
+<body>
+<noscript>
+  <div class="no-print" style="background:#fff3cd;border:1px solid#d6a816;padding:10px;margin-bottom:14px;">
+    Print this page (Ctrl+P / Cmd+P). Post it on your fridge or keep a photo on your phone so you never miss a reporting date.
+  </div>
+</noscript>
+
+<div class="container">
+<header>
+  <h1>Jury Duty Date Tracker</h1>
+  <div class="subtitle">Asdale Dynamics, LLC &bull; Plain-English tools for everyday life &bull; No account needed &bull; No affiliate links</div>
+</header>
+
+<p>Jury service can stretch across weeks with on-call reporting dates. Use this tracker to record every date so you never miss a summons deadline. Post it on your fridge or keep a photo on your phone.</p>
+
+<div class="fields nobreak">
+  <div class="field"><label>Juror name</label><input></div>
+  <div class="field"><label>Juror ID / summons number</label><input></div>
+  <div class="field"><label>Courthouse</label><input></div>
+  <div class="field"><label>Date summons received</label><input></div>
+  <div class="field"><label>First reporting date</label><input></div>
+  <div class="field"><label>Jury call-in number</label><input></div>
+  <div class="field"><label>Call-in hours</label><input></div>
+</div>
+
+<h2>Reporting calendar</h2>
+<table class="nobreak">
+  <thead>
+    <tr>
+      <th style="width:11%;">Date</th>
+      <th style="width:11%;">Day of week</th>
+      <th style="width:15%;">Report? (Yes / No / On-call)</th>
+      <th style="width:13%;">Reporting time</th>
+      <th style="width:18%;">Location / courtroom</th>
+      <th style="width:18%;">Confirmed by (call-in or mail)</th>
+      <th style="width:14%;">Notes</th>
+    </tr>
+  </thead>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>On-call reporting instructions</h2>
+<p>Many courts require you to call a recording each evening to learn whether you must report the next day. Write your court's instructions here:</p>
+<div class="fields nobreak">
+  <div class="field" style="grid-column: 1 / -1;"><label>Call-in phone number</label><input></div>
+  <div class="field"><label>When to call (time)</label><input></div>
+  <div class="field"><label>What "report" means on the recording</label><input></div>
+  <div class="field"><label>What "do not report" means on the recording</label><input></div>
+  <div class="field" style="grid-column: 1 / -1;"><label>What happens if you miss the call</label><input></div>
+</div>
+
+<h3>Evening check-in log</h3>
+<table class="nobreak">
+  <thead><tr><th style="width:14%;">Date called</th><th style="width:28%;">Result (report / do not report)</th><th style="width:28%;">Next reporting date</th><th style="width:14%;">Your initials</th><th style="width:16%;">Notes</th></tr></thead>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>Key deadlines</h2>
+<table class="nobreak">
+  <thead><tr><th style="width:30%;">Item</th><th style="width:18%;">Due date</th><th style="width:14%;">Completed?</th><th style="width:38%;">Notes</th></tr></thead>
+  <tr class="empty"><td>Return juror questionnaire</td><td></td><td><span>☐ Yes ☐ No</span></td><td></td></tr>
+  <tr class="empty"><td>First day of service</td><td></td><td><span>☐ Yes ☐ No</span></td><td></td></tr>
+  <tr class="empty"><td>Expense reimbursement claim</td><td></td><td><span>☐ Yes ☐ No</span></td><td></td></tr>
+  <tr class="empty"><td>Proof-of-service to employer</td><td></td><td><span>☐ Yes ☐ No</span></td><td></td></tr>
+  <tr class="empty"><td>Service expected to end</td><td></td><td><span>☐ Yes ☐ No</span></td><td></td></tr>
+</table>
+
+<h2>If your service becomes a trial</h2>
+<p>If you are selected for a jury, record the trial schedule here:</p>
+<div class="fields nobreak">
+  <div class="field"><label>Trial start date</label><input></div>
+  <div class="field"><label>Expected trial end date</label><input></div>
+  <div class="field"><label>Daily court hours</label><input></div>
+  <div class="field"><label>Judge's name</label><input></div>
+  <div class="field"><label>Courtroom number</label><input></div>
+  <div class="field"><label>Sequestered (stay overnight)?</label><input></div>
+  <div class="field" style="grid-column: 1 / -1;"><label>Dates to tell your employer</label><input></div>
+</div>
+
+<h2>"Don't miss" reminders</h2>
+<ul class="reminders nobreak">
+  <li><input type="checkbox"> Never ignore a summons. Missing a reporting date can lead to fines or a contempt of court finding.</li>
+  <li><input type="checkbox"> Call the night before. If your court uses a recording, check it every evening even if you think you are done.</li>
+  <li><input type="checkbox"> Tell your employer early. Give them the dates from this tracker as soon as you know them.</li>
+  <li><input type="checkbox"> If you cannot report for a specific date due to illness, emergency, or hardship, call the jury clerk immediately—do not just stay home.</li>
+</ul>
+
+<h2>After service ends</h2>
+<ul class="nobreak">
+  <li><input type="checkbox"> Mark your final service date here: <input style="width:150px;"></li>
+  <li><input type="checkbox"> File your expense claim before the deadline above.</li>
+  <li><input type="checkbox"> Give your employer the court's proof-of-service document if they ask.</li>
+  <li><input type="checkbox"> Remove this tracker from public view once service is fully complete and all paperwork is done.</li>
+</ul>
+
+<div class="notice">
+  Jury service is a legal obligation. Ignoring a summons can result in fines or a contempt finding.<br>
+  <em>This tracker is general information, not legal advice.</em>
+</div>
+
+<div class="credit">
+  Created by <strong>Asdale Dynamics, LLC</strong> — plain-English tools for everyday life. No account needed. No affiliate links.
+</div>
+</div>
+</body>
+</html>

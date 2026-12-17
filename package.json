@@ -1,0 +1,14 @@
+{
+  "name": "free-jury-duty-kit",
+  "version": "1.0.0",
+  "description": "Fillable, printable, no-account jury duty kit — checklist, employer letter, expense log, what-to-bring list, date tracker. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

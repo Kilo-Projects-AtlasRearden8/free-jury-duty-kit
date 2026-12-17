@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jury Duty Expense Log — Asdale Dynamics, LLC</title>
+<style>
+  @media print {
+    body { font-size: 11pt; color: #000; background: #fff; }
+    .no-print, .credit, .noprint { display: none !important; }
+    a { text-decoration: none; color: #000; }
+    input[type="checkbox"] { width: 14px; height: 14px; }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.5; color: #1a1a1a; margin: 0; padding: 18px; background: #f7f7f7; }
+  .container { max-width: 760px; margin: 0 auto; background: #fff; padding: 26px 30px 30px; border: 1px solid #ccc; }
+  header { border-bottom: 3px double #1a1a1a; padding-bottom: 12px; margin-bottom: 18px; }
+  h1 { font-size: 20pt; margin: 0 0 4px 0; letter-spacing: 0.2px; }
+  h2 { font-size: 12.5pt; margin: 20px 0 6px; border-bottom: 1px solid #999; padding-bottom: 3px; }
+  h3 { font-size: 11pt; margin: 14px 0 5px; }
+  .subtitle { font-size: 9.5pt; color: #444; margin-top: 2px; }
+  .tip { background: #eef6ff; border-left: 4px solid #2f6f9f; padding: 8px 12px; font-size: 8.8pt; margin: 10px 0 14px; }
+  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 16px; margin: 10px 0 4px; }
+  .field { font-size: 9pt; }
+  .field input { width: 100%; border: none; border-bottom: 1px solid #666; padding: 2px 0; background: transparent; font-size: 9pt; }
+  .field input:focus { outline: none; border-bottom-color: #1a1a1a; }
+  label { font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.5px; color: #666; }
+  ul { list-style: none; padding: 0; margin: 8px 0 14px; }
+  ul li { margin: 0 0 6px; font-size: 9.6pt; }
+  ul li input { margin-right: 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 9pt; }
+  th, td { border: 1px solid #777; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #eaeaea; font-weight: bold; }
+  tr.empty td { height: 24px; }
+  td input, td select { width: 100%; border: none; border-bottom: 1px solid #666; padding: 2px 0; background: transparent; font-size: 9pt; }
+  td input:focus { outline: none; border-bottom-color: #1a1a1a; }
+  .money { text-align: right; }
+  .money input { width: 100%; }
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 16px; margin: 10px 0; }
+  .summary .field { font-size: 9pt; }
+  .notice { background: #f3f3f3; border-left: 4px solid #1a1a1a; padding: 8px 12px; font-size: 8.8pt; margin: 12px 0; }
+  .credit { font-size: 8pt; color: #555; border-top: 1px solid #ccc; margin-top: 22px; padding-top: 8px; }
+  .nobreak { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+<noscript>
+  <div class="no-print" style="background:#fff3cd;border:1px solid#d6a816;padding:10px;margin-bottom:14px;">
+    Print this page (Ctrl+P / Cmd+P). Save every receipt and log each expense the day it happens.
+  </div>
+</noscript>
+
+<div class="container">
+<header>
+  <h1>Jury Duty Expense Log</h1>
+  <div class="subtitle">Asdale Dynamics, LLC &bull; Plain-English tools for everyday life &bull; No account needed &bull; No affiliate links</div>
+</header>
+
+<p>Courts often reimburse jurors for parking, mileage, and sometimes meals, plus a small daily juror fee. Save every receipt and write down each expense the day it happens. Submit your claim within the court's deadline (commonly 30–90 days after service ends).</p>
+
+<div class="fields nobreak">
+  <div class="field"><label>Juror name</label><input></div>
+  <div class="field"><label>Juror ID / summons number</label><input></div>
+  <div class="field"><label>Courthouse</label><input></div>
+  <div class="field"><label>Reimbursement form due date</label><input></div>
+  <div class="field"><label>Court juror pay rate (per day, if any) $</label><input></div>
+  <div class="field"><label>Mileage reimbursement rate (per mile, if any) $</label><input></div>
+</div>
+
+<h2>How to use this log</h2>
+<ul class="nobreak">
+  <li><input type="checkbox"> Enter one row per expense (parking, mileage, meals, other court-approved costs).</li>
+  <li><input type="checkbox"> Attach or tape each receipt to a separate sheet and number the sheets to match the log rows.</li>
+  <li><input type="checkbox"> At the end of service, add up each column and complete the court's reimbursement form.</li>
+  <li><input type="checkbox"> Make a photocopy of the completed form and all receipts before mailing or handing them in.</li>
+  <li><input type="checkbox"> Track the date you submitted the claim and follow up if you do not hear back within the court's stated time frame.</li>
+</ul>
+
+<h2>Daily expense log</h2>
+<table>
+  <thead>
+    <tr><th style="width:12%;">Date</th><th style="width:18%;">Expense type</th><th style="width:36%;">Description</th><th style="width:14%;" class="money">Amount</th><th style="width:10%;">Receipt saved?</th><th style="width:10%;">Receipt #</th></tr>
+  </thead>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td class="money"><input></td><td><span>☐ Yes ☐ No</span></td><td><input></td></tr>
+</table>
+<p class="nobreak"><strong>Subtotal this page: $</strong> <input style="width:120px;"></p>
+
+<h2>Mileage log (if your court pays mileage)</h2>
+<table>
+  <thead>
+    <tr><th style="width:12%;">Date</th><th style="width:20%;">From (home/work)</th><th style="width:24%;">To (courthouse)</th><th style="width:14%;">Round-trip miles</th><th style="width:15%;" class="money">Rate per mile</th><th style="width:15%;" class="money">Amount</th></tr>
+  </thead>
+  <tr class="empty"><td></td><td></td><td></td><td><input></td><td class="money"><input>$</td><td class="money"><input>$</td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td><input></td><td class="money"><input>$</td><td class="money"><input>$</td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td><input></td><td class="money"><input>$</td><td class="money"><input>$</td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td><input></td><td class="money"><input>$</td><td class="money"><input>$</td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td><input></td><td class="money"><input>$</td><td class="money"><input>$</td></tr>
+  <tr class="empty"><td></td><td></td><td></td><td><input></td><td class="money"><input>$</td><td class="money"><input>$</td></tr>
+</table>
+<p class="nobreak"><strong>Mileage subtotal: $</strong> <input style="width:120px;"></p>
+
+<h2>Reimbursement summary</h2>
+<div class="summary nobreak">
+  <div class="field"><label>Parking and other receipts total $</label><input></div>
+  <div class="field"><label>Mileage total $</label><input></div>
+  <div class="field"><label>Juror daily pay (days served × daily rate) $</label><input></div>
+  <div class="field"><label>Total to claim $</label><input></div>
+</div>
+
+<div class="fields nobreak" style="margin-top:10px;">
+  <div class="field"><label>Claim submitted on</label><input></div>
+  <div class="field"><label>Submitted by</label><input></div>
+  <div class="field"><label>Confirmation number (if any)</label><input></div>
+  <div class="field"><label>Follow-up date if no payment received</label><input></div>
+</div>
+
+<h2>Common reimbursable expenses (check your court's rules)</h2>
+<ul class="nobreak">
+  <li><input type="checkbox"> Parking at the courthouse or juror lot</li>
+  <li><input type="checkbox"> Mileage from home or work to the courthouse</li>
+  <li><input type="checkbox"> Bus, train, or rideshare fare (some courts only if you do not drive)</li>
+  <li><input type="checkbox"> Meals on long trial days (some courts only; many do not cover meals)</li>
+</ul>
+<p class="nobreak"><strong>Usually NOT reimbursable:</strong> Childcare, pet care, lost wages, coffee or snacks, tolls (unless specified), parking tickets or fines.</p>
+
+<h2>Tips</h2>
+<ul class="nobreak">
+  <li><input type="checkbox"> Take a photo of each receipt the same day, in case the paper copy fades or gets lost.</li>
+  <li><input type="checkbox"> Write the date and purpose on each receipt if it is not already clear.</li>
+  <li><input type="checkbox"> Courts usually pay by check mailed to your home address; make sure the court has your current address.</li>
+  <li><input type="checkbox"> If you are paid by your employer while serving (some employers continue wages), you may need to turn over your juror pay to your employer—check your company's policy.</li>
+</ul>
+
+<div class="notice">
+  Save every receipt. This log is general information, not legal or tax advice.
+</div>
+
+<div class="credit">
+  Created by <strong>Asdale Dynamics, LLC</strong> — plain-English tools for everyday life. No account needed. No affiliate links.
+</div>
+</div>
+</body>
+</html>
